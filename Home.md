@@ -16,24 +16,21 @@ To synchronize tables, the table must already exist in both locations, with a si
 
 Synchronizations are configured through **.job** files located in **bin**. Example file:
 
-[SYNC]
-connectionString1=dsn=[myDSN1]
-connectionString2=dsn=[myDSN2]
-
-[cases]
-#1 for 1->2, 2 for 1<->2
-direction=1
-syncInterval=10
-
-table1Name=cases
-table1pkCol=casenum
-table1modTimeCol=date_modified
-table1dontUpdate=casenum
-
-table2Name=cases
-table2pkCol=casenum
-table2modTimeCol=date_modified
-table2dontUpdate=casenum
+> [SYNC]
+> connectionString1=dsn=[myDSN1]
+> connectionString2=dsn=[myDSN2]
+> [cases]
+> #1 for 1->2, 2 for 1<->2
+> direction=1
+> syncInterval=10
+> table1Name=cases
+> table1pkCol=casenum
+> table1modTimeCol=date_modified
+> table1dontUpdate=casenum
+> table2Name=cases
+> table2pkCol=casenum
+> table2modTimeCol=date_modified
+> table2dontUpdate=casenum
 
 ## Details
 * **[SYNC]** Contains connection strings for the two databases you are trying to sync. See [pyodbc getting started](https://github.com/mkleehammer/pyodbc/wiki/Getting-started) and more for DSN structuring. 
