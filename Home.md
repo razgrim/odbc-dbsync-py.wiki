@@ -16,9 +16,9 @@ To synchronize tables, the table must already exist in both locations, with a si
 
 Synchronizations are configured through **.job** files located in **bin**. Example file:
 
-`[SYNC]`
-`connectionString1=dsn=[myDSN1]`
-`connectionString2=dsn=[myDSN2]`
+`[SYNC]
+connectionString1=dsn=[myDSN1]`
+connectionString2=dsn=[myDSN2]`
 `[cases]`
 `#1 for 1->2, 2 for 1<->2`
 `direction=1`
