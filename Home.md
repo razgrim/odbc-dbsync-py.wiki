@@ -18,9 +18,9 @@ Synchronizations are configured through **.job** files located in **bin**. Examp
 
 [SYNC]
 
-connectionString1=dsn=needles
+connectionString1=dsn=database1
 
-connectionString2=dsn=needlesLocal
+connectionString2=dsn=database2
 
 [cases]
 
