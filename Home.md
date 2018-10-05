@@ -44,5 +44,5 @@ table2dontUpdate=casenum
 * **table1pkCol**: Primary key, to match table values on. If table has multiple primary keys, you may enter sql code to parse these primary keys into a single pk value such as (string(pk1,pk2)) _(untested)_. These will be used in the select statement, and the "where" block of update statements. 
 * **table1modTimeCol**: If you want row changes to synchronize, you must specify a column indicating "time modified" that odbc-dbsync-py can use to determine which row contains the most recent information. Note that if the row is modified on both sides, the row with the most recent "time modified" will overwrite the other. 
 * **table1dontUpdate**: Columns on this table that should NOT be updated. You want to list your PK's here, comma separated. 
-* **table2....* Configure these entries same as above, but for the destination table. Your configuration for both will likely be identical. 
+* **table2....** Configure these entries same as above, but for the destination table. Your configuration for both will likely be identical. 
 
