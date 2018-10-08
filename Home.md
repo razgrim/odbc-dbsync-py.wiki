@@ -4,7 +4,7 @@ Welcome to the odbc-dbsync-py wiki!
 
 This application is a simple non-intrusive, ODBC based table/database synchronization service script, written in Python. Out of the box, it can handle 1 and 2 way insert/update synchronization on tables of similar schema. It requires tables to have primary key(s) to function. "time modified" timestamps are also required for update synchronization. 
 
-This software and guide assumes you have reasonable SQL proficiency to understand the configuration and risks of this software. **Note again: This software should NOT be used for update sync of critical data. If changes are made to two rows of the same PK before a sync, the oldest row data will be lost.**
+This software and guide assumes you have reasonable SQL proficiency to understand the configuration and risks of this software. **Note: Although this software has a 2 way sync feature, it should not be used on critical data.** The 2 way sync methodology is based on comparing time modified on two rows and determining which is more recent. Winner takes all, and the most recent row will completely overwrite the least recent. 
 
 # Installation
 
