@@ -9,7 +9,8 @@ This software and guide assumes you have reasonable SQL proficiency to understan
 # Installation
 
 Dependencies: 
-[pyodbc](https://github.com/mkleehammer/pyodbc) to run. this can be installed with `pip install pyodbc`, 
+
+[pyodbc](https://github.com/mkleehammer/pyodbc) `pip install pyodbc`
 
 python-dateutil 'pip install python-dateutil'
 
