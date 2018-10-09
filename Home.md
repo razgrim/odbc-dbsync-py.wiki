@@ -16,7 +16,7 @@ python-dateutil `pip install python-dateutil`
 
 consult Python documentation on pip usage. 
 
-To synchronize tables, the table must already exist in both locations, with a similar schema. Similar schema means: same number of columns, same column names. You do have some flexibility with table names, see below.  
+To synchronize tables, the table must already exist in both locations, with a similar schema. Similar schema means: same number of columns, same column names, similar data types. You do have some flexibility with table names, see below.  
 
 # Configuration
 
