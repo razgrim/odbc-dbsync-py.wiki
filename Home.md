@@ -12,7 +12,7 @@ Dependencies:
 
 [pyodbc](https://github.com/mkleehammer/pyodbc) `pip install pyodbc`
 
-python-dateutil 'pip install python-dateutil'
+python-dateutil `pip install python-dateutil`
 
 consult Python documentation on pip usage. 
 
