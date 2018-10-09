@@ -8,7 +8,12 @@ This software and guide assumes you have reasonable SQL proficiency to understan
 
 # Installation
 
-This application requires [pyodbc](https://github.com/mkleehammer/pyodbc) to run. this can be installed with `pip install pyodbc`, consult Python documentation on pip usage. 
+Dependencies: 
+[pyodbc](https://github.com/mkleehammer/pyodbc) to run. this can be installed with `pip install pyodbc`, 
+
+python-dateutil 'pip install python-dateutil'
+
+consult Python documentation on pip usage. 
 
 To synchronize tables, the table must already exist in both locations, with a similar schema. Similar schema means: same number of columns, same column names. You do have some flexibility with table names, see below.  
 
